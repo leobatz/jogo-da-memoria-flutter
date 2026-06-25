@@ -1,17 +1,100 @@
-# jogo_da_memoria
+# 🧠 Jogo da Memória
 
-A new Flutter project.
+Um jogo da memória desenvolvido em **Flutter** como atividade da disciplina de Desenvolvimento Mobile. O objetivo do jogo é encontrar todos os pares de cartas no menor número possível de tentativas.
 
-## Getting Started
+## 📱 Funcionalidades
 
-This project is a starting point for a Flutter application.
+* Tabuleiro em formato de grade utilizando `GridView`.
+* Embaralhamento aleatório das cartas a cada partida.
+* Animação ao virar as cartas.
+* Verificação automática de pares.
+* Contador de tentativas.
+* Tela de vitória ao encontrar todos os pares.
+* Reinício da partida a qualquer momento.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tecnologias Utilizadas
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Flutter
+* Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Estrutura do Projeto
+
+```text
+lib/
+├── main.dart
+├── models/
+│   └── card_model.dart
+└── screens/
+    └── memory_game_screen.dart
+```
+
+## 📋 Pré-requisitos
+
+Antes de executar o projeto, é necessário possuir:
+
+* Flutter SDK instalado
+* Dart SDK (incluído com o Flutter)
+* Android Studio ou Visual Studio Code
+* Emulador Android ou dispositivo físico configurado
+
+Para verificar se o ambiente está configurado corretamente, execute:
+
+```bash
+flutter doctor
+```
+
+## ▶️ Como Executar o Projeto
+
+### 1. Clone o repositório
+
+```bash
+git clone <URL_DO_REPOSITORIO>
+```
+
+### 2. Acesse a pasta do projeto
+
+```bash
+cd jogo_memoria
+```
+
+### 3. Instale as dependências
+
+```bash
+flutter pub get
+```
+
+### 4. Execute o aplicativo
+
+```bash
+flutter run
+```
+
+Caso existam vários dispositivos conectados, liste-os com:
+
+```bash
+flutter devices
+```
+
+Depois, execute em um dispositivo específico:
+
+```bash
+flutter run -d <ID_DO_DISPOSITIVO>
+```
+
+##
+
+## 🎮 Como Jogar
+
+1. Inicie uma nova partida.
+2. Toque em uma carta para revelá-la.
+3. Escolha uma segunda carta.
+4. Se as cartas forem iguais, elas permanecem viradas.
+5. Se forem diferentes, elas serão ocultadas novamente após um curto intervalo.
+6. Continue até encontrar todos os pares.
+7. Ao final da partida, será exibida uma mensagem de vitória com o número de tentativas realizadas.
+
+##
+
+## 📄 Licença
+
+Este projeto foi desenvolvido exclusivamente para fins acadêmicos como atividade da disciplina de Desenvolvimento Mobile.
